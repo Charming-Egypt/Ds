@@ -1,4 +1,8 @@
 <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
@@ -225,7 +229,7 @@
         </div>
         <div class="splash-footer">
             <span>Powered by</span>
-            <a href="https://www.discover-sharm.com" target="_blank" class="splash-link">Discover Sharm</a>
+            <a href="https://charming-egypt.github.io/Ds/bucket/" target="_blank" class="splash-link">Discover Sharm</a>
         </div>
     </div>
 
@@ -408,7 +412,7 @@
     <div class="twrap" id="twrap"></div>
 
     <!-- ✨ Load Firebase config from external file FIRST -->
-    <script src="https://www.discover-sharm.com/fares/js/config.js"></script>
+    <script src="https://charming-egypt.github.io/Ds/bucket//fares/js/config.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
@@ -1421,7 +1425,7 @@
         function delI(id){if(confirm('Delete this item?')){M=M.filter(function(i){return i.id!==id;});menuPg();saveFB('menu',M);toast('Deleted');}}
         function saveI(){var id=$('iid').value;var img=$('iimgData').value||uploadedImageData;var d={name:$('inm').value,emoji:$('iem').value||'',cat:$('ict').value,image:img||null,prices:{EGP:parseFloat($('ieg').value)||0,USD:parseFloat($('iusd').value)||0,EUR:parseFloat($('ieur').value)||0}};if(id){var i=M.find(function(x){return x.id===parseInt(id);});if(i)Object.assign(i,d);}else{d.id=Math.max.apply(null,M.map(function(x){return x.id;}).concat([0]))+1;M.push(d);}closeIM();menuPg();saveFB('menu',M);toast(id?'Item updated':'Item added');}
         function handleImageUpload(event){var file=event.target.files[0];if(!file)return;var reader=new FileReader();reader.onload=function(e){uploadedImageData=e.target.result;var p=$('imgPreview');if(p){p.innerHTML='<img src="'+e.target.result+'" style="width:100%;height:100%;object-fit:cover">';}if($('iimgData'))$('iimgData').value=e.target.result;};reader.readAsDataURL(file);}
-        function qrPg(){var g=$('qrGrid');if(g){g.innerHTML='';T.forEach(function(t){var url='https://www.discover-sharm.com/app/store.html?restaurant='+R.id+'&table='+t.id;var c=document.createElement('div');c.style.cssText='background:#fff;border-radius:16px;padding:0.8rem;text-align:center;color:#000';c.innerHTML='<div style="font-weight:700;font-size:0.7rem;margin-bottom:0.3rem">Table '+t.id+'</div><div id="q'+t.id+'"></div>';g.appendChild(c);new QRCode(document.getElementById('q'+t.id),{text:url,width:90,height:90,colorDark:'#000',colorLight:'#fff'});});}}
+        function qrPg(){var g=$('qrGrid');if(g){g.innerHTML='';T.forEach(function(t){var url='https://charming-egypt.github.io/Ds/bucket//app/store.html?restaurant='+R.id+'&table='+t.id;var c=document.createElement('div');c.style.cssText='background:#fff;border-radius:16px;padding:0.8rem;text-align:center;color:#000';c.innerHTML='<div style="font-weight:700;font-size:0.7rem;margin-bottom:0.3rem">Table '+t.id+'</div><div id="q'+t.id+'"></div>';g.appendChild(c);new QRCode(document.getElementById('q'+t.id),{text:url,width:90,height:90,colorDark:'#000',colorLight:'#fff'});});}}
         function genQ(){qrPg();}
         function settPg(){if($('s1'))$('s1').value=R.name||'';if($('s2'))$('s2').value=R.phone||'';if($('s3'))$('s3').value=R.desc||'';if($('s4'))$('s4').value=R.cuisine||'';if($('s5'))$('s5').value=R.area||'';if($('s6'))$('s6').value=R.image||'';if($('s7'))$('s7').value=R.logo||'';if($('fbConfigText'))$('fbConfigText').value=firebaseConfig?JSON.stringify(firebaseConfig,null,2):'Config loaded from external file';updateUsersListInSettings();updateCategoriesListInSettings();}
         function saveS(){R.name=$('s1')?$('s1').value:'';R.phone=$('s2')?$('s2').value:'';R.desc=$('s3')?$('s3').value:'';R.cuisine=$('s4')?$('s4').value:'';R.area=$('s5')?$('s5').value:'';R.image=$('s6')?$('s6').value:'';R.logo=$('s7')?$('s7').value:'';localStorage.setItem('restaurant_'+rid,JSON.stringify(R));var sn=$('sname');if(sn)sn.textContent=R.name;var hn=$('hn');if(hn)hn.textContent=R.name;saveFB('info',R);toast('Settings saved');}
@@ -1653,5 +1657,378 @@
         showSplashScreen();
     })();
     </script>
+</body>
+</html>
+=1.0">
+  <title>Discover Sharm - Mobile App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap');
+    body { font-family: 'Cairo', sans-serif; background-color: #030712; }
+    .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-0 sm:p-4">
+
+  <!-- Mobile App Frame Container -->
+  <div class="w-full sm:max-w-md h-screen sm:h-[844px] bg-slate-950 sm:rounded-[40px] sm:border-[8px] sm:border-slate-800 shadow-2xl flex flex-col overflow-hidden relative">
+
+    <!-- App Status Bar -->
+    <div class="bg-slate-900/80 backdrop-blur px-6 py-3 flex justify-between items-center text-xs text-slate-400 select-none z-20 border-b border-slate-800/60">
+      <span class="font-bold text-white">09:41</span>
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-signal text-[10px]"></i>
+        <i class="fa-solid fa-wifi text-[10px]"></i>
+        <i class="fa-solid fa-battery-full text-emerald-400"></i>
+      </div>
+    </div>
+
+    <!-- App Header -->
+    <div class="bg-slate-900 px-5 py-4 border-b border-slate-800 flex items-center justify-between z-10">
+      <div class="flex items-center gap-3">
+        <div class="bg-gradient-to-br from-cyan-500 to-blue-600 p-2.5 rounded-2xl text-white shadow-lg shadow-cyan-500/20">
+          <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+        </div>
+        <div>
+          <h1 class="text-base font-extrabold text-white leading-tight">Discover Sharm</h1>
+          <p class="text-[11px] text-cyan-400 font-medium">مُولّد الوسائط الذكي (rv21-rv36)</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="exportUpdatedJson()" class="bg-emerald-600 hover:bg-emerald-500 text-white w-9 h-9 rounded-xl flex items-center justify-center shadow-lg shadow-emerald-600/30 transition" title="تصدير reviews.json">
+          <i class="fa-solid fa-download text-sm"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- App Body (Tabs View) -->
+    <div class="flex-1 overflow-y-auto custom-scrollbar p-4 space-y-4 pb-20">
+      
+      <!-- Quick Stats Card -->
+      <div class="bg-gradient-to-br from-slate-900 to-slate-900/60 border border-slate-800 rounded-2xl p-4 flex items-center justify-between shadow-xl">
+        <div>
+          <span class="text-xs text-slate-400">حالة المراجعات التجريبية</span>
+          <h2 class="text-lg font-extrabold text-white mt-0.5">16 مراجعة نشطة</h2>
+        </div>
+        <button onclick="generateAll()" class="bg-cyan-600 hover:bg-cyan-500 text-white px-3.5 py-2 rounded-xl text-xs font-bold transition shadow-md shadow-cyan-600/20 flex items-center gap-1.5">
+          <i class="fa-solid fa-bolt"></i> توليد الكل
+        </button>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="space-y-2">
+        <div class="relative">
+          <i class="fa-solid fa-search absolute right-3.5 top-3 text-slate-500 text-xs"></i>
+          <input type="text" id="searchInput" oninput="renderAppList()" placeholder="ابحث بالاسم أو الجنسية..." 
+            class="w-full bg-slate-900 border border-slate-800 rounded-xl pr-9 pl-4 py-2.5 text-xs text-slate-200 focus:outline-none focus:border-cyan-500 transition">
+        </div>
+        <div class="flex gap-1.5">
+          <button onclick="setFilter('all')" id="filter-all" class="flex-1 py-1.5 text-[11px] font-semibold rounded-lg bg-cyan-600 text-white transition">الكل</button>
+          <button onclick="setFilter('excursion')" id="filter-excursion" class="flex-1 py-1.5 text-[11px] font-semibold rounded-lg bg-slate-900 text-slate-400 border border-slate-800 transition">الرحلات</button>
+          <button onclick="setFilter('transfer')" id="filter-transfer" class="flex-1 py-1.5 text-[11px] font-semibold rounded-lg bg-slate-900 text-slate-400 border border-slate-800 transition">التوصيل</button>
+        </div>
+      </div>
+
+      <!-- Reviews Feed List -->
+      <div id="appReviewsList" class="space-y-2.5">
+        <!-- Dynamic items -->
+      </div>
+    </div>
+
+    <!-- App Bottom Navigation Bar -->
+    <div class="absolute bottom-0 left-0 right-0 bg-slate-900/90 backdrop-blur-md border-t border-slate-800 px-6 py-3 flex justify-around items-center z-20">
+      <button onclick="switchTab('feed')" id="nav-feed" class="flex flex-col items-center gap-1 text-cyan-400 transition">
+        <i class="fa-solid fa-layer-group text-base"></i>
+        <span class="text-[10px] font-medium">المراجعات</span>
+      </button>
+      <button onclick="switchTab('terminal')" id="nav-terminal" class="flex flex-col items-center gap-1 text-slate-500 hover:text-slate-300 transition">
+        <i class="fa-solid fa-terminal text-base"></i>
+        <span class="text-[10px] font-medium">السجل</span>
+      </button>
+      <button onclick="exportUpdatedJson()" class="flex flex-col items-center gap-1 text-slate-500 hover:text-slate-300 transition">
+        <i class="fa-solid fa-file-arrow-down text-base"></i>
+        <span class="text-[10px] font-medium">تصدير JSON</span>
+      </button>
+    </div>
+
+    <!-- Detail / Prompt Modal Sheet -->
+    <div id="detailModal" class="absolute inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex flex-col justify-end transition-all">
+      <div class="bg-slate-900 border-t border-slate-800 rounded-t-[32px] p-6 max-h-[85vh] overflow-y-auto custom-scrollbar space-y-4 shadow-2xl">
+        <div class="flex justify-between items-center pb-3 border-b border-slate-800">
+          <div class="flex items-center gap-2">
+            <span id="modalReviewId" class="text-xs font-mono bg-cyan-950 text-cyan-400 px-2 py-0.5 rounded">rv21</span>
+            <h3 id="modalReviewName" class="text-sm font-bold text-white">Anna K.</h3>
+          </div>
+          <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-800 text-slate-400 flex items-center justify-center hover:text-white">&times;</button>
+        </div>
+
+        <div class="space-y-3 text-xs">
+          <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 text-slate-300">
+            <span class="text-slate-500 block mb-1">الرحلة أو الخدمة:</span>
+            <span id="modalItemName" class="font-semibold text-white">Ras Mohammed Snorkeling Trip</span>
+          </div>
+
+          <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 text-slate-300">
+            <span class="text-slate-500 block mb-1">نص المراجعة:</span>
+            <p id="modalReviewText" class="italic text-slate-300">"Snorkeled right next to a sea turtle..."</p>
+          </div>
+
+          <div class="space-y-1">
+            <span class="text-[11px] font-bold text-cyan-400">أوامر الذكاء الاصطناعي (Prompts):</span>
+            <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 font-mono text-[11px] text-slate-300 space-y-2">
+              <div>
+                <span class="text-slate-500 block"># الأفاتار (256x256 WebP):</span>
+                <p id="modalAvatarPrompt" class="text-emerald-400 mt-0.5">...</p>
+              </div>
+              <div id="modalPhotosContainer" class="border-t border-slate-900 pt-2">
+                <span class="text-slate-500 block"># صور الرحلة:</span>
+                <div id="modalPhotosList" class="text-sky-400 mt-0.5 space-y-1">...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <button onclick="generateCurrentModalMedia()" class="w-full bg-cyan-600 hover:bg-cyan-500 text-white py-3 rounded-xl font-bold text-xs shadow-lg shadow-cyan-600/30 transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> توليد ومعالجة الوسائط (WebP)
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Terminal Sheet / View -->
+    <div id="terminalSheet" class="absolute inset-0 bg-slate-950 z-40 hidden flex flex-col pt-14 pb-20 px-4">
+      <div class="flex justify-between items-center mb-3 pb-2 border-b border-slate-800">
+        <span class="text-xs font-bold text-cyan-400 flex items-center gap-2"><i class="fa-solid fa-terminal"></i> سجل العمليات الفورية</span>
+        <button onclick="clearTerminal()" class="text-xs text-slate-500 hover:text-white">مسح السجل</button>
+      </div>
+      <div id="terminalLogs" class="flex-1 overflow-y-auto custom-scrollbar font-mono text-[11px] text-slate-300 space-y-1.5">
+        <p class="text-slate-500">[النظام] تطبيق Discover Sharm جاهز للاستخدام...</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    let reviewsData = [
+      { id: "rv21", name: "Anna K.", nationality: "PL", rating: 5, section: "excursion", itemId: "e1", itemName: "Ras Mohammed Snorkeling Trip", text: { en: "Snorkeled right next to a sea turtle at the second stop. The guide pointed it out and everyone got a good look. Unforgettable." } },
+      { id: "rv22", name: "Sofia R.", nationality: "ES", rating: 5, section: "excursion", itemId: "e2", itemName: "White Desert Safari & BBQ Dinner", text: { en: "The BBQ dinner was way more than I expected, lots of grilled meat, salads and bread. The camel ride was a fun surprise." } },
+      { id: "rv23", name: "Pavel N.", nationality: "CZ", rating: 5, section: "transfer", itemId: "t1", itemName: "Tourist H1 Airport Transfer", text: { en: "The driver was waiting right at arrivals with my name on a sign and helped with the bags. Smooth ride to the hotel." } },
+      { id: "rv24", name: "Lucas M.", nationality: "FR", rating: 5, section: "excursion", itemId: "e1", itemName: "Ras Mohammed Snorkeling Trip", text: { en: "Lunch on the beach was better than expected, fresh and plenty of it. The snorkeling gear was in good shape and fit well." } },
+      { id: "rv25", name: "Ivan P.", nationality: "RU", rating: 5, section: "excursion", itemId: "e2", itemName: "White Desert Safari & BBQ Dinner", text: { en: "Quad biking over the dunes was the highlight. The guides explained safety first and stayed close the whole time." } },
+      { id: "rv26", name: "Sophie L.", nationality: "FR", rating: 5, section: "transfer", itemId: "t1", itemName: "Tourist H1 Airport Transfer", text: { en: "Booked for 4 people with kids, and the H1 had plenty of room for the stroller and suitcases. The AC was great." } },
+      { id: "rv27", name: "Yuki T.", nationality: "JP", rating: 5, section: "excursion", itemId: "e1", itemName: "Ras Mohammed Snorkeling Trip", text: { en: "First time snorkeling and the guide was patient with me. I got a life vest without even asking. Booked in two minutes on Discover Sharm." } },
+      { id: "rv28", name: "Noura A.", nationality: "KW", rating: 5, section: "excursion", itemId: "e2", itemName: "White Desert Safari & BBQ Dinner", text: { en: "Tea with the Bedouins was my favourite part, such a warm welcome. The stars were incredible, no city lights at all." } },
+      { id: "rv29", name: "Mohamed R.", nationality: "EG", rating: 5, section: "transfer", itemId: "t1", itemName: "Tourist H1 Airport Transfer", text: { en: "Used it for an airport drop-off at 4 am. The driver arrived 10 minutes early and drove safely. Highly recommend." } },
+      { id: "rv30", name: "Omar F.", nationality: "EG", rating: 5, section: "excursion", itemId: "e1", itemName: "Ras Mohammed Snorkeling Trip", text: { en: "Pickup at 7:30 from the lobby and back by evening, nothing to worry about. Fair price for a full day with park fees and lunch included." } },
+      { id: "rv31", name: "Daniel S.", nationality: "US", rating: 5, section: "excursion", itemId: "e2", itemName: "White Desert Safari & BBQ Dinner", text: { en: "Booked on Discover Sharm the day before for the next afternoon, confirmation came in minutes, and the pickup was on time." } },
+      { id: "rv32", name: "Anders J.", nationality: "SE", rating: 5, section: "transfer", itemId: "t1", itemName: "Tourist H1 Airport Transfer", text: { en: "My flight landed early and the driver was already tracking it, so no waiting. Clear communication on WhatsApp before and after." } },
+      { id: "rv33", name: "Emma W.", nationality: "GB", rating: 4, section: "excursion", itemId: "e1", itemName: "Ras Mohammed Snorkeling Trip", text: { en: "Beautiful reefs. The sea was a bit choppy on the way, so bring motion tablets if you're sensitive. The staff were lovely." } },
+      { id: "rv34", name: "Marta L.", nationality: "IT", rating: 5, section: "excursion", itemId: "e2", itemName: "White Desert Safari & BBQ Dinner", text: { en: "Perfect evening: dunes at sunset, quad, camel and dinner, all in about 5 hours. We were dropped back at our hotel safely." } },
+      { id: "rv35", name: "Zeynep D.", nationality: "TR", rating: 4, section: "transfer", itemId: "t1", itemName: "Tourist H1 Airport Transfer", text: { en: "Comfortable car and a polite driver. The ride to our hotel was a bit long, but that's the distance, nothing to do with the service." } },
+      { id: "rv36", name: "Ali H.", nationality: "SA", rating: 4, section: "excursion", itemId: "e2", itemName: "White Desert Safari & BBQ Dinner", text: { en: "Good value for an evening. Dust gets everywhere, so bring a scarf like they say. Would book again." } }
+    ];
+
+    let currentFilter = 'all';
+    let activeReviewId = null;
+
+    function createRng(seedStr) {
+      let h = 0;
+      for (let i = 0; i < seedStr.length; i++) h = (h << 5) - h + seedStr.charCodeAt(i) | 0;
+      let state = Math.abs(h) || 1;
+      return () => {
+        state ^= state << 13;
+        state ^= state >>> 17;
+        state ^= state << 5;
+        return (state >>> 0) / 0x100000000;
+      };
+    }
+
+    const NATIONALITY_NAMES = {
+      PL: 'Polish', ES: 'Spanish', CZ: 'Czech', FR: 'French', RU: 'Russian',
+      JP: 'Japanese', KW: 'Kuwaiti', EG: 'Egyptian', US: 'American', SE: 'Swedish',
+      GB: 'British', IT: 'Italian', TR: 'Turkish', SA: 'Saudi'
+    };
+
+    function getAvatarPrompt(review) {
+      const rng = createRng(`${review.id}:avatar:var`);
+      const age = [24, 29, 34, 39, 45, 52][Math.floor(rng() * 6)];
+      const nat = NATIONALITY_NAMES[review.nationality] || review.nationality;
+      const firstName = review.name.split(' ')[0];
+      const hair = ['short dark hair', 'blonde wavy hair', 'curly brown hair', 'stylish short haircut'][Math.floor(rng() * 4)];
+      return `Ultra-realistic selfie portrait of a real ${nat} person, ${age} years old, '${firstName}', ${hair}, warm friendly smile, Sharm El-Sheikh resort background.`;
+    }
+
+    function getPhotoPrompts(review) {
+      if (review.rating !== 5) return [];
+      const rng = createRng(`${review.id}:photo:var`);
+      if (rng() >= 0.45) return [];
+      const count = 1 + Math.floor(rng() * 3);
+      
+      let pool = [];
+      if (review.itemId === 'e1') {
+        pool = ['Underwater photo snorkeling in Ras Mohammed reef, turquoise water, sea turtle.', 'Candid photo from white boat sun deck in Ras Mohammed.', 'Grilled seafood lunch platter at a beach terrace in Sharm.'];
+      } else if (review.itemId === 'e2') {
+        pool = ['Tourists riding quad bikes on golden Sinai desert sand dunes at sunset.', 'Friendly camel resting on desert sand at dusk, warm sunset.', 'Bedouin copper teapot pouring hot tea in a desert camp.'];
+      } else {
+        pool = ['Clean white Hyundai H1 tourist van parked at Sharm airport arrivals.', 'Inside clean Hyundai H1 van, luggage arranged in back.'];
+      }
+      return pool.slice(0, count);
+    }
+
+    function log(msg, type = 'info') {
+      const term = document.getElementById('terminalLogs');
+      const color = type === 'success' ? 'text-emerald-400' : 'text-slate-300';
+      term.innerHTML += `<p class="${color}">[${new Date().toLocaleTimeString()}] ${msg}</p>`;
+      term.scrollTop = term.scrollHeight;
+    }
+
+    function clearTerminal() {
+      document.getElementById('terminalLogs').innerHTML = '';
+    }
+
+    function renderAppList() {
+      const container = document.getElementById('appReviewsList');
+      const search = document.getElementById('searchInput').value.toLowerCase();
+      container.innerHTML = '';
+
+      const filtered = reviewsData.filter(r => {
+        const matchesFilter = currentFilter === 'all' || r.section === currentFilter;
+        const matchesSearch = r.name.toLowerCase().includes(search) || r.id.toLowerCase().includes(search);
+        return matchesFilter && matchesSearch;
+      });
+
+      filtered.forEach(r => {
+        const photosCount = getPhotoPrompts(r).length;
+        const hasGen = Boolean(r.avatar && r.avatar.includes('rv'));
+
+        const card = document.createElement('div');
+        card.className = "bg-slate-900 border border-slate-800 rounded-2xl p-3.5 flex items-center justify-between gap-3 active:scale-[0.99] transition cursor-pointer";
+        card.onclick = () => openModal(r.id);
+
+        card.innerHTML = `
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-center text-cyan-400 font-bold text-xs">
+              ${r.id.toUpperCase()}
+            </div>
+            <div>
+              <h4 class="font-bold text-white text-xs flex items-center gap-1.5">
+                ${r.name} <span class="text-[10px] text-slate-400 font-normal">(${r.nationality})</span>
+              </h4>
+              <p class="text-[11px] text-slate-400 mt-0.5 truncate max-w-[180px]">${r.itemName}</p>
+            </div>
+          </div>
+          <div class="flex flex-col items-end gap-1">
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded ${hasGen ? 'bg-emerald-950 text-emerald-400' : 'bg-slate-800 text-slate-400'}">
+              ${hasGen ? 'جاهز' : 'معلق'}
+            </span>
+            ${photosCount > 0 ? `<span class="text-[9px] text-cyan-400">${photosCount} صور</span>` : ''}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      ['all', 'excursion', 'transfer'].forEach(f => {
+        const btn = document.getElementById(`filter-${f}`);
+        if (f === filter) btn.className = 'flex-1 py-1.5 text-[11px] font-semibold rounded-lg bg-cyan-600 text-white transition';
+        else btn.className = 'flex-1 py-1.5 text-[11px] font-semibold rounded-lg bg-slate-900 text-slate-400 border border-slate-800 transition';
+      });
+      renderAppList();
+    }
+
+    function switchTab(tab) {
+      const feed = document.getElementById('appReviewsList').parentElement;
+      const term = document.getElementById('terminalSheet');
+      const navFeed = document.getElementById('nav-feed');
+      const navTerm = document.getElementById('nav-terminal');
+
+      if (tab === 'feed') {
+        term.classList.add('hidden');
+        navFeed.className = 'flex flex-col items-center gap-1 text-cyan-400 transition';
+        navTerm.className = 'flex flex-col items-center gap-1 text-slate-500 hover:text-slate-300 transition';
+      } else {
+        term.classList.remove('hidden');
+        navTerm.className = 'flex flex-col items-center gap-1 text-cyan-400 transition';
+        navFeed.className = 'flex flex-col items-center gap-1 text-slate-500 hover:text-slate-300 transition';
+      }
+    }
+
+    function openModal(id) {
+      activeReviewId = id;
+      const review = reviewsData.find(r => r.id === id);
+      document.getElementById('modalReviewId').innerText = review.id;
+      document.getElementById('modalReviewName').innerText = review.name + ` (${NATIONALITY_NAMES[review.nationality] || review.nationality})`;
+      document.getElementById('modalItemName').innerText = review.itemName;
+      document.getElementById('modalReviewText').innerText = `"${review.text.en}"`;
+      
+      document.getElementById('modalAvatarPrompt').innerText = getAvatarPrompt(review);
+      
+      const photos = getPhotoPrompts(review);
+      const photosListEl = document.getElementById('modalPhotosList');
+      if (photos.length > 0) {
+        document.getElementById('modalPhotosContainer').style.display = 'block';
+        photosListEl.innerHTML = photos.map((p, i) => `<div>صورة ${i+1}: ${p}</div>`).join('');
+      } else {
+        document.getElementById('modalPhotosContainer').style.display = 'none';
+      }
+
+      document.getElementById('detailModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('detailModal').classList.add('hidden');
+    }
+
+    function generateCurrentModalMedia() {
+      const review = reviewsData.find(r => r.id === activeReviewId);
+      review.avatar = `/img/avatars/${review.id}.webp`;
+      review.demoMedia = true;
+      const photos = getPhotoPrompts(review);
+      if (photos.length > 0) {
+        review.images = photos.map((_, i) => `/img/reviews/demo-${review.id}-${i+1}.webp`);
+      }
+      log(`[App] تم توليد الوسائط بصيغة WebP للمراجعة ${review.id}`, 'success');
+      closeModal();
+      renderAppList();
+    }
+
+    function generateAll() {
+      reviewsData.forEach(r => {
+        r.avatar = `/img/avatars/${r.id}.webp`;
+        r.demoMedia = true;
+        const photos = getPhotoPrompts(r);
+        if (photos.length > 0) {
+          r.images = photos.map((_, i) => `/img/reviews/demo-${r.id}-${i+1}.webp`);
+        }
+      });
+      log(`[App] تم توليد وتحديث كافة الوسائط لـ 16 مراجعة بنجاح!`, 'success');
+      renderAppList();
+    }
+
+    function exportUpdatedJson() {
+      reviewsData.forEach(r => {
+        r.avatar = `/img/avatars/${r.id}.webp`;
+        r.demoMedia = true;
+        const photos = getPhotoPrompts(r);
+        if (photos.length > 0) r.images = photos.map((_, i) => `/img/reviews/demo-${r.id}-${i+1}.webp`);
+      });
+
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(reviewsData, null, 2));
+      const downloadAnchor = document.createElement('a');
+      downloadAnchor.setAttribute("href", dataStr);
+      downloadAnchor.setAttribute("download", "reviews.json");
+      document.body.appendChild(downloadAnchor);
+      downloadAnchor.click();
+      downloadAnchor.remove();
+      log('[App] تم تصدير ملف reviews.json بنجاح.', 'success');
+    }
+
+    renderAppList();
+  </script>
 </body>
 </html>
